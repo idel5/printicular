@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Printacular", "Printacular\Printacular\Printacular.csproj", "{FC0C2955-A665-4FF0-B40D-34152619F230}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Printacular.Client", "Printacular\Printacular.Client\Printacular.Client.csproj", "{8DBDE1A9-992E-43F1-A3C6-6B38135BBF9A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Printacular.Data", "Printacular.Data\Printacular.Data.csproj", "{592D8F1D-B086-4086-A7FB-BAD441201B76}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FC0C2955-A665-4FF0-B40D-34152619F230}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC0C2955-A665-4FF0-B40D-34152619F230}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC0C2955-A665-4FF0-B40D-34152619F230}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC0C2955-A665-4FF0-B40D-34152619F230}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8DBDE1A9-992E-43F1-A3C6-6B38135BBF9A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8DBDE1A9-992E-43F1-A3C6-6B38135BBF9A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8DBDE1A9-992E-43F1-A3C6-6B38135BBF9A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8DBDE1A9-992E-43F1-A3C6-6B38135BBF9A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{592D8F1D-B086-4086-A7FB-BAD441201B76}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{592D8F1D-B086-4086-A7FB-BAD441201B76}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{592D8F1D-B086-4086-A7FB-BAD441201B76}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{592D8F1D-B086-4086-A7FB-BAD441201B76}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

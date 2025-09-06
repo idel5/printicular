@@ -1,0 +1,2 @@
+dotnet ef dbcontext scaffold "Server=127.0.0.1;Port=5432;Database=printacular;User Id=postgres;Password=postgres;" Npgsql.EntityFrameworkCore.PostgreSQL --output-dir=DbSource --project="Printacular.Data"
+
